@@ -6,3 +6,4 @@
 
 | 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员页 |
 | --- | --- | --- | --- | --- | --- |
+| LexiCue | [@skylar-deepmind](https://github.com/skylar-deepmind) | 帮英语学习者边读边查词，连同原句一起收藏 | [仓库](https://github.com/skylar-deepmind/LexiCue) | [在线体验](https://skylar-deepmind.github.io/LexiCue/zh/experience/) | [学员页](skylar-deepmind.md) |
