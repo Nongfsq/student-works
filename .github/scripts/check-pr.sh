@@ -12,7 +12,7 @@ login=${AUTHOR,,}
 mapfile -t changes < <(git diff --name-status --no-renames "$BASE"...$HEAD)
 n=${#changes[@]}
 [ "$n" -ge 1 ] || fail "这个 PR 没有改动任何文件。"
-[ "$n" -le 2 ] || fail "一个 PR 最多改两个文件（作品列表和你的学员页）。这次改了 $n 个：${changes[*]}"
+[ "$n" -le 2 ] || fail "一个 PR 最多改两个文件（作品列表和你的学员感想）。这次改了 $n 个：${changes[*]}"
 
 # Text only: git numstat prints "-" for binary files.
 if git diff --numstat "$BASE"...$HEAD | grep -q '^-'; then
@@ -33,10 +33,10 @@ for change in "${changes[@]}"; do
     [ "$status" = "M" ] || fail "作品列表只能修改，不能删除。"
     list_file=$file
   else
-    [ "${name,,}" = "$login.md" ] || fail "学员页的文件名必须是你的 GitHub 用户名：$AUTHOR.md（现在是 $name）。不能改别人的学员页。"
-    [[ "$status" =~ ^[AM]$ ]] || fail "不能删除学员页。要删请在课程群里找老师。"
+    [ "${name,,}" = "$login.md" ] || fail "学员感想的文件名必须是你的 GitHub 用户名：$AUTHOR.md（现在是 $name）。不能改别人的学员感想。"
+    [[ "$status" =~ ^[AM]$ ]] || fail "不能删除学员感想。要删请在课程群里找老师。"
     size=$(git cat-file -s "$HEAD:$file")
-    [ "$size" -le 30000 ] || fail "学员页太长了（$size 字节），请控制在 30000 字节以内。"
+    [ "$size" -le 30000 ] || fail "学员感想太长了（$size 字节），请控制在 30000 字节以内。"
   fi
 done
 
@@ -60,10 +60,10 @@ if [ -n "$list_file" ]; then
       grep -qE '\[仓库\]\(https?://[^)]+\)' <<<"$repo" || fail "仓库一格要写成 [仓库](链接)：$row"
       page=$(awk -F'|' '{gsub(/^ +| +$/, "", $7); print $7}' <<<"$row")
       if [[ "$page" != "—" && "$page" != "-" ]]; then
-        [[ "$page" =~ $page_link ]] || fail "学员感想一格要写成 [读一读](你的GitHub用户名.md)，没写学员页就写 —：$row"
+        [[ "$page" =~ $page_link ]] || fail "学员感想一格要写成 [读一读](你的GitHub用户名.md)，没写学员感想就写 —：$row"
         page=${BASH_REMATCH[1]}
-        grep -qiE "\[@${page%.md}\]\(" <<<"$row" || fail "学员感想只能链接到这件作品作者自己的学员页，$page 的主人不在作者一格里：$row"
-        git cat-file -e "$HEAD:cohorts/$cohort/$page" 2>/dev/null || fail "学员感想链接的学员页 $page 不存在。先在同一个 PR 里加上它，或者改成 —：$row"
+        grep -qiE "\[@${page%.md}\]\(" <<<"$row" || fail "学员感想一格只能链接到这件作品作者自己的那一篇，$page 的主人不在作者一格里：$row"
+        git cat-file -e "$HEAD:cohorts/$cohort/$page" 2>/dev/null || fail "学员感想一格链接的 $page 不存在。先在同一个 PR 里加上它，或者改成 —：$row"
       fi
     fi
   done < "$tmp"

@@ -111,7 +111,7 @@ Example of the difference:
 
 ## Step 5. Draft, then let the student decide
 
-Write the page from the template [templates/学员页.md](templates/学员页.md),
+Write the page from the template [templates/学员感想.md](templates/学员感想.md),
 keeping the student's wording; fix only typos and obvious grammar. Delete
 sections they did not answer and every HTML comment. Keep it under 30,000 bytes.
 
@@ -167,7 +167,7 @@ to paste:
    at the top of the PR), open the same cohort folder, **Add file → Create new
    file**, name it `<login>.md`, paste the page, and commit to that branch so it
    joins the same PR.
-4. Title: `<cohort>: <作品名>` (page only: `<cohort>: 学员页`).
+4. Title: `<cohort>: <作品名>` (page only: `<cohort>: 学员感想`).
 
 ## Step 8. After submitting
 
