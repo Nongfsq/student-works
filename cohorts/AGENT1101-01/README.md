@@ -2,10 +2,10 @@
 
 [← 返回所有期次](../../README.md)
 
-每位同学一行，**按 GitHub 用户名字母顺序**插入。作品的代码留在你自己的仓库，这里只放链接。点作品名，可以读作者自己写的学员页：做了什么、学到了什么、感想和感谢。写法见 [提交规则](../../CONTRIBUTING.md)。
+每位同学一行，**按 GitHub 用户名字母顺序**插入。作品的代码留在你自己的仓库，这里只放链接。想写感想、学到的东西或感谢，在这个文件夹里新建 `你的GitHub用户名.md`，再在“学员感想”一格链接它。写法见 [提交规则](../../CONTRIBUTING.md)。
 
-| 作品 | 作者 | 一句话简介 | 仓库 | 演示 |
-| --- | --- | --- | --- | --- |
-| [简乐](FR-42.md) | [@FR-42](https://github.com/FR-42) | 帮助普通人快速上手的音乐创作软件 | [仓库](https://github.com/FR-42/RootSound/) | — |
-| [SimuSub](Hanchen-mirror.md) | [@Hanchen-mirror](https://github.com/Hanchen-mirror) | 为 Mac 用户提供字幕同传、直播录制与剪辑 | [仓库](https://github.com/Hanchen-mirror/SimuSub) | — |
-| [LexiCue](skylar-deepmind.md) | [@skylar-deepmind](https://github.com/skylar-deepmind) | 帮英语学习者边读边查词，连同原句一起收藏 | [仓库](https://github.com/skylar-deepmind/LexiCue) | [在线体验](https://skylar-deepmind.github.io/LexiCue/zh/experience/) |
+| 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员感想 |
+| --- | --- | --- | --- | --- | --- |
+| 简乐 | [@FR-42](https://github.com/FR-42) | 帮助普通人快速上手的音乐创作软件 | [仓库](https://github.com/FR-42/RootSound/) | — | [读一读](FR-42.md) |
+| SimuSub | [@Hanchen-mirror](https://github.com/Hanchen-mirror) | 为 Mac 用户提供字幕同传、直播录制与剪辑 | [仓库](https://github.com/Hanchen-mirror/SimuSub) | — | [读一读](Hanchen-mirror.md) |
+| LexiCue | [@skylar-deepmind](https://github.com/skylar-deepmind) | 帮英语学习者边读边查词，连同原句一起收藏 | [仓库](https://github.com/skylar-deepmind/LexiCue) | [在线体验](https://skylar-deepmind.github.io/LexiCue/zh/experience/) | [读一读](skylar-deepmind.md) |
