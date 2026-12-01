@@ -6,3 +6,4 @@
 
 | 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员页 |
 | --- | --- | --- | --- | --- | --- |
+| 简历工坊 | [@frank-ace666](https://github.com/frank-ace666) | 面向求职新手的离线简历制作与 PDF 导出工具 | [仓库](https://github.com/frank-ace666/resume-app) | — | [学员页](frank-ace666.md) |
