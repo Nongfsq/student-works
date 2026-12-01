@@ -7,3 +7,4 @@
 | 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员页 |
 | --- | --- | --- | --- | --- | --- |
 | 简乐 | [@FR-42](https://github.com/FR-42) | 帮助普通人快速上手的音乐创作软件 | [仓库](https://github.com/FR-42/RootSound/) | — | [学员页](FR-42.md) |
+| SimuSub | [@Hanchen-mirror](https://github.com/Hanchen-mirror) | 为 Mac 用户提供字幕同传、直播录制与剪辑 | [仓库](https://github.com/Hanchen-mirror/SimuSub) | — | [学员页](Hanchen-mirror.md) |
