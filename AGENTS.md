@@ -118,10 +118,11 @@ sections they did not answer and every HTML comment. Keep it under 30,000 bytes.
 Write the table row:
 
 ```markdown
-| 作品名 | [@login](https://github.com/login) | 一句话简介（30 字以内） | [仓库](repo-url) | [视频](demo-url) 或 — | [学员页](login.md) 或 — |
+| [作品名](login.md) | [@login](https://github.com/login) | 一句话简介（30 字以内） | [仓库](repo-url) | [视频](demo-url) 或 — |
 ```
 
-Six cells, no `|` inside a cell. Group work lists every member in the 作者 cell,
+Five cells, no `|` inside a cell. Link the work name to the student page
+only if the student has one; otherwise write the name as plain text. Group work lists every member in the 作者 cell,
 separated by spaces, and must include the student submitting. The row goes in
 alphabetical order of the GitHub username, case-insensitive.
 

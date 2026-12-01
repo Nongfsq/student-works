@@ -44,6 +44,7 @@ done
 
 if [ -n "$list_file" ]; then
   me="\[@$login\]\(https://github\.com/$login/?\)"
+  page_link='^\[[^]]+\]\(([A-Za-z0-9-]+\.md)\)$'
   tmp=$(mktemp)
   git diff -U0 "$BASE"...$HEAD -- "$list_file" | grep -E '^[+-]' | grep -vE '^(\+\+\+|---) ' > "$tmp" || true
   [ -s "$tmp" ] || fail "作品列表没有改动任何行。"
@@ -54,11 +55,16 @@ if [ -n "$list_file" ]; then
     grep -qiE "$me" <<<"$row" || fail "只能改作者一格里有你自己（[@$AUTHOR](https://github.com/$AUTHOR)）的行：$row"
     if [[ "$line" == +* ]]; then
       cols=$(awk -F'|' '{print NF-2}' <<<"$row")
-      [ "$cols" -eq 6 ] || fail "每行要正好 6 列（作品 | 作者 | 简介 | 仓库 | 演示 | 学员页），这一行有 $cols 列：$row"
+      [ "$cols" -eq 5 ] || fail "每行要正好 5 列（作品 | 作者 | 简介 | 仓库 | 演示），这一行有 $cols 列：$row"
       repo=$(awk -F'|' '{print $5}' <<<"$row")
       grep -qE '\[仓库\]\(https?://[^)]+\)' <<<"$repo" || fail "仓库一格要写成 [仓库](链接)：$row"
-      page=$(awk -F'|' '{gsub(/^ +| +$/, "", $7); print $7}' <<<"$row")
-      [[ "$page" =~ ^(—|-|\[学员页\]\([A-Za-z0-9-]+\.md\))$ ]] || fail "学员页一格要写成 [学员页](你的GitHub用户名.md)，没有就写 —：$row"
+      work=$(awk -F'|' '{gsub(/^ +| +$/, "", $2); print $2}' <<<"$row")
+      if [[ "$work" == *"]("* ]]; then
+        [[ "$work" =~ $page_link ]] || fail "作品一格只能链接到学员页，写成 [作品名](你的GitHub用户名.md)；没有学员页就只写作品名：$row"
+        page=${BASH_REMATCH[1]}
+        grep -qiE "\[@${page%.md}\]\(" <<<"$row" || fail "作品名只能链接到这件作品作者自己的学员页，$page 的主人不在作者一格里：$row"
+        git cat-file -e "$HEAD:cohorts/$cohort/$page" 2>/dev/null || fail "作品名链接的学员页 $page 不存在。先在同一个 PR 里加上它，或者去掉链接：$row"
+      fi
     fi
   done < "$tmp"
 fi
