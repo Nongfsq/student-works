@@ -7,3 +7,4 @@
 | 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员感想 |
 | --- | --- | --- | --- | --- | --- |
 | 简历工坊 | [@frank-ace666](https://github.com/frank-ace666) | 面向求职新手的离线简历制作与 PDF 导出工具 | [仓库](https://github.com/frank-ace666/resume-app) | — | [读一读](frank-ace666.md) |
+| TagSprig | [@Yindfeng](https://github.com/Yindfeng) | 帮拍照修图的人整理照片、悬浮对照参考图 | [仓库](https://github.com/Yindfeng/TagSprig) | [视频](https://github.com/Yindfeng/TagSprig/raw/refs/heads/codex/quick-reference/docs/media/TagSprig-demo.mp4) | [读一读](Yindfeng.md) |
