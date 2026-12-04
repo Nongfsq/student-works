@@ -9,3 +9,4 @@
 | 简乐 | [@FR-42](https://github.com/FR-42) | 帮助普通人快速上手的音乐创作软件 | [仓库](https://github.com/FR-42/RootSound/) | — | [读一读](FR-42.md) |
 | SimuSub | [@Hanchen-mirror](https://github.com/Hanchen-mirror) | 为 Mac 用户提供字幕同传、直播录制与剪辑 | [仓库](https://github.com/Hanchen-mirror/SimuSub) | — | [读一读](Hanchen-mirror.md) |
 | LexiCue | [@skylar-deepmind](https://github.com/skylar-deepmind) | 帮英语学习者边读边查词，连同原句一起收藏 | [仓库](https://github.com/skylar-deepmind/LexiCue) | [在线体验](https://skylar-deepmind.github.io/LexiCue/zh/experience/) | [读一读](skylar-deepmind.md) |
+| Now What | [@Taouyh](https://github.com/Taouyh) | 帮有空档的人按时间和条件快速开始一件事 | [仓库](https://github.com/Taouyh/now-what-to-do) | [在线体验](https://taouyh.github.io/now-what-to-do/) | [读一读](Taouyh.md) |
