@@ -8,4 +8,5 @@
 | --- | --- | --- | --- | --- | --- |
 | 简乐 | [@FR-42](https://github.com/FR-42) | 帮助普通人快速上手的音乐创作软件 | [仓库](https://github.com/FR-42/RootSound/) | — | [读一读](FR-42.md) |
 | SimuSub | [@Hanchen-mirror](https://github.com/Hanchen-mirror) | 为 Mac 用户提供字幕同传、直播录制与剪辑 | [仓库](https://github.com/Hanchen-mirror/SimuSub) | — | [读一读](Hanchen-mirror.md) |
+| 声格 | [@ioi610](https://github.com/ioi610) | 帮外语学习者逐句跟读、接话，记住整集对白 | [仓库](https://github.com/ioi610/shengge) | [视频](https://github.com/ioi610/shengge/releases/latest/download/Shengge-Guide-zh-CN.mp4) | — |
 | LexiCue | [@skylar-deepmind](https://github.com/skylar-deepmind) | 帮英语学习者边读边查词，连同原句一起收藏 | [仓库](https://github.com/skylar-deepmind/LexiCue) | [在线体验](https://skylar-deepmind.github.io/LexiCue/zh/experience/) | [读一读](skylar-deepmind.md) |
