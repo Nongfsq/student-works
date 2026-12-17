@@ -6,6 +6,7 @@
 
 | 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员感想 |
 | --- | --- | --- | --- | --- | --- |
+| Dayweave | [@Arshi117](https://github.com/Arshi117) | 把课表、待办和日历汇成桌面一角的一条任务条 | [仓库](https://github.com/Arshi117/Dayweave) | [在线体验](https://arshi117.github.io/Dayweave/) | [读一读](Arshi117.md) |
 | 简乐 | [@FR-42](https://github.com/FR-42) | 帮助普通人快速上手的音乐创作软件 | [仓库](https://github.com/FR-42/RootSound/) | — | [读一读](FR-42.md) |
 | SimuSub | [@Hanchen-mirror](https://github.com/Hanchen-mirror) | 为 Mac 用户提供字幕同传、直播录制与剪辑 | [仓库](https://github.com/Hanchen-mirror/SimuSub) | — | [读一读](Hanchen-mirror.md) |
 | LexiCue | [@skylar-deepmind](https://github.com/skylar-deepmind) | 帮英语学习者边读边查词，连同原句一起收藏 | [仓库](https://github.com/skylar-deepmind/LexiCue) | [在线体验](https://skylar-deepmind.github.io/LexiCue/zh/experience/) | [读一读](skylar-deepmind.md) |
