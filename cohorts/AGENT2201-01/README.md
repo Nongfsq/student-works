@@ -6,3 +6,5 @@
 
 | 作品 | 作者 | 一句话简介 | 仓库 | 演示 | 学员感想 |
 | --- | --- | --- | --- | --- | --- |
+| Hayu 项目启动 | [@hayu5200](https://github.com/hayu5200) | 用智能体帮项目发起人理清需求、调研同类产品 | [仓库](https://github.com/hayu5200/hayu-project-start-skill) | — | [读一读](hayu5200.md) |
+| Hayu 项目初始化 | [@hayu5200](https://github.com/hayu5200) | 用智能体帮开发者搭建项目目录、文档和 Git 仓库 | [仓库](https://github.com/hayu5200/hayu-product) | — | [读一读](hayu5200.md) |
